@@ -335,7 +335,7 @@
   
   <script src="assets/js/main.js" defer></script>
   <script>
-    (function () {
+    document.addEventListener("DOMContentLoaded", function () {
       var btn = document.getElementById("langToggle");
       var nodes = document.querySelectorAll("[data-en]");
       nodes.forEach(function (el) { el.setAttribute("data-de", el.innerHTML); });
@@ -347,7 +347,7 @@
           });
         });
       }
-    })();
+    });
   </script>
 </body>
 </html>
