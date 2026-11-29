@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <title>Konzeptioneller Demonstrator – KI-gestützte Prozessanalyse (Claude)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+
+    <div class="page">
+      <header>
+        <div class="header-inner grid">
+          <div class="brand">
+            <span>Portfolio</span>
+            <span data-i18n="brand_tagline">PROCUREMENT · EPROCUREMENT · WEB</span>
+          </div>
+          <nav class="header-nav">
+            <a href="/index.html#expertise" data-i18n="nav_expertise">Expertise</a>
+            <a href="/index.html#projects" data-i18n="nav_projects">Projekte</a>
+            <a href="/index.html#background" data-i18n="nav_background">Werdegang</a>
+            <a href="/index.html#contact" data-i18n="nav_contact">Kontakt</a>
+          </nav>
+          <div class="header-controls">
+            <button id="langToggle" class="btn-outline" type="button" aria-label="Switch language">EN</button>
+            <a class="btn-outline" href="/index.html">&larr; <span data-i18n="case_back">Zurück</span></a>
+          </div>
+        </div>
+      </header>
+
+      <main id="main">
+        <section class="section">
+          <div class="grid">
+            <div class="section-head">
+              <span data-en="Concept demonstrator">Konzeptioneller Demonstrator</span>
+            </div>
+            <div class="section-body">
+              <section class="case">
+                <header class="case-header">
+                  <h1 data-en="AI-assisted process analysis: from requirement to purchase order">KI-gestützte Prozessanalyse: Vom Bedarf bis zur Auftragsvergabe</h1>
+                  <p class="case-subtitle" data-en="Procurement · Claude · process automation (concept)">Procurement · Claude · Prozessautomatisierung (Konzept)</p>
+                </header>
+
+                <section class="case-section">
+                  <h2 data-en="Classification">Einordnung</h2>
+                  <p data-en="This is a conceptual example, not a client project. It shows how I approach process analysis and automation: understand the process first, assess automation potential, then use AI in a controlled way.">
+                    Dies ist ein konzeptionelles Beispiel und kein Kundenprojekt. Es zeigt meine Vorgehensweise bei Prozessanalyse und Automatisierung:
+                    erst den Prozess verstehen, dann Automatisierungspotenzial bewerten, dann KI kontrolliert einsetzen.
+                  </p>
+                </section>
+
+                <section class="case-section">
+                  <h2 data-en="Starting point">Ausgangslage</h2>
+                  <p data-en="In technical project procurement, requirement, quote comparison, award, delivery tracking and invoice checking often run through e-mail, Excel and several systems. The result is media breaks, manual follow-ups and little status transparency.">
+                    Im technischen Projekteinkauf laufen Bedarf, Angebotsvergleich, Vergabe, Terminverfolgung und Rechnungsprüfung häufig über E-Mails,
+                    Excel und mehrere Systeme. Die Folgen sind Medienbrüche, manuelle Nachverfolgung und geringe Statustransparenz.
+                  </p>
+                </section>
+
+                <section class="case-section">
+                  <h2 data-en="Approach">Vorgehen</h2>
+                  <ol>
+                    <li data-en="Structure the as-is process into phases, roles and handovers.">Ist-Prozess in Phasen, Rollen und Übergaben strukturieren.</li>
+                    <li data-en="Identify pain points and recurring manual steps.">Schwachstellen und wiederkehrende manuelle Schritte identifizieren.</li>
+                    <li data-en="Rate automation potential by effort, risk and data quality.">Automatisierungspotenzial nach Aufwand, Risiko und Datenqualität bewerten.</li>
+                    <li data-en="Design a Claude workflow: inputs, prompts, output format and validation rules.">Claude-Workflow entwerfen: Eingaben, Prompts, Ausgabeformat und Prüfregeln.</li>
+                    <li data-en="Define human-in-the-loop: negotiation, approval and award stay with the buyer.">Human-in-the-Loop festlegen: Verhandlung, Freigabe und Vergabe bleiben beim Einkäufer.</li>
+                  </ol>
+                </section>
+
+                <section class="case-section">
+                  <h2 data-en="Agent concept">Agenten-Konzept</h2>
+                  <ul>
+                    <li data-en="<strong>Document agent:</strong> summarises quotes and specifications using a fixed schema."><strong>Dokumenten-Agent:</strong> fasst Angebote und Spezifikationen nach festem Schema zusammen.</li>
+                    <li data-en="<strong>Comparison agent:</strong> prepares prices, lead times and deviations as a table."><strong>Vergleichs-Agent:</strong> bereitet Preise, Lieferzeiten und Abweichungen tabellarisch vor.</li>
+                    <li data-en="<strong>Deadline agent:</strong> flags missing documents and schedule risks."><strong>Termin-Agent:</strong> markiert fehlende Unterlagen und Terminrisiken.</li>
+                  </ul>
+                  <p data-en="Each agent only prepares and checks. Decisions and approvals remain with people.">
+                    Jeder Agent bereitet nur vor und prüft. Entscheidungen und Freigaben bleiben beim Menschen.
+                  </p>
+                </section>
+
+                <section class="case-section">
+                  <h2 data-en="Key insight">Erkenntnis</h2>
+                  <p data-en="The biggest lever is clear process steps and clean data fields, not full automation. AI speeds up preparation and checking; responsibility stays with the specialist.">
+                    Der größte Hebel liegt in klaren Prozessschritten und sauberen Datenfeldern, nicht in vollständiger Automatisierung.
+                    KI beschleunigt Vorbereitung und Prüfung, die Verantwortung bleibt bei der Fachkraft.
+                  </p>
+                </section>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="grid">
+        <p>&copy; <span id="year"></span> Tolgay Özdemir</p>
+        <span data-i18n="footer_loc">Haltern am See · Deutschland</span>
+      </footer>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      (function () {
+        var btn = document.getElementById("langToggle");
+        var nodes = document.querySelectorAll("[data-en]");
+        nodes.forEach(function (el) { el.setAttribute("data-de", el.innerHTML); });
+        if (btn) {
+          btn.addEventListener("click", function () {
+            var en = btn.textContent.trim() === "DE";
+            nodes.forEach(function (el) {
+              el.innerHTML = en ? el.getAttribute("data-en") : el.getAttribute("data-de");
+            });
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
