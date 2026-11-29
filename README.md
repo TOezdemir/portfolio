@@ -8,9 +8,10 @@ Persönliche Portfolio-Website von Tolgay Özdemir – gebaut mit Vanilla HTML, 
 
 ## ✨ Features
 
-- **Zweisprachig (DE / EN)** – vollständiger Sprachumschalter via JavaScript i18n ohne externe Bibliothek
+- **Zweisprachig (DE / EN)** – Sprachumschalter via JavaScript ohne externe Bibliothek. Die Haupttexte stehen in `assets/js/main.js` (`data-i18n`), neuere Elemente tragen ihre englische Fassung direkt im HTML (`data-en`).
 - **Responsive Layout** – CSS Grid-basiertes Design, optimiert für alle Bildschirmgrößen
 - **Consulting Cases** – ausführliche Case Studies zu eProcurement-Projekten (van Laack & Partners, Parasus)
+- **KI-Demonstrator** – konzeptionelles Beispiel zur KI-gestützten Prozessanalyse im Einkauf (Claude, Agenten-Konzept, Human-in-the-Loop). Klar als Konzept gekennzeichnet, kein Kundenprojekt.
 - **Barrierefreiheit** – Skip-Link, semantisches HTML, ARIA-Labels
 - **Kein Framework** – bewusst ohne React oder Build-Tool, reines Vanilla Web
 
@@ -34,8 +35,14 @@ Persönliche Portfolio-Website von Tolgay Özdemir – gebaut mit Vanilla HTML, 
 ├── index.html          # Hauptseite
 ├── vanlaack.html       # Case Study: van Laack & Partners
 ├── parasus.html        # Case Study: Parasus
-├── styles.css          # Globales Stylesheet
-└── main.js             # i18n, Navigation, Jahr-Update
+├── dpt-demo.html       # Konzeptioneller Demonstrator: KI-gestützte Prozessanalyse
+├── assets/
+│   ├── css/
+│   │   └── styles.css  # Globales Stylesheet
+│   └── js/
+│       └── main.js     # i18n, Navigation, Jahr-Update
+└── backup/
+    └── index.html      # Sicherungskopie der Startseite (nicht produktiv)
 ```
 
 ---
