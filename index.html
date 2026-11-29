@@ -55,6 +55,7 @@
               <span data-i18n="hero_tag2">Ivalua Implementation</span>
               <span data-i18n="hero_tag3">Technical Solution Consulting</span>
               <span data-i18n="hero_tag4">React · TypeScript · Supabase</span>
+              <span data-en="AI-assisted process analysis (Claude)">KI-gestützte Prozessanalyse (Claude)</span>
             </div>
             <div class="hero-actions">
               <a class="btn-accent" href="#projects" data-i18n="hero_cta_projects">Projekte ansehen</a>
@@ -67,6 +68,7 @@
                 <dt data-i18n="hero_meta2_label">Standort</dt>
                 <dd>Haltern am See, Deutschland</dd>
               </dl>
+            </div>
             </div><!-- /.hero-block -->
           </div>
         </div>
@@ -110,6 +112,17 @@
                   <span>React</span>
                   <span>TypeScript</span>
                   <span>Supabase</span>
+                </div>
+              </article>
+              <article class="list-item">
+                <h3 data-en="AI & Automation">KI & Automatisierung</h3>
+                <p data-en="Structured use of Claude for analysis, documentation and drafting. Process automation is shown as a conceptual demonstrator.">
+                  Strukturierte Nutzung von Claude für Analyse, Dokumentation und Entwurfsarbeit.
+                  Prozessautomatisierung als konzeptioneller Demonstrator.
+                </p>
+                <div class="list-tags">
+                  <span>Claude</span>
+                  <span data-en="Process analysis">Prozessanalyse</span>
                 </div>
               </article>
               <article class="list-item">
@@ -228,6 +241,22 @@
                 </a>
               </div>
             </article>
+
+            <article class="project">
+              <h3 data-en="AI-assisted process analysis (demonstrator)">KI-gestützte Prozessanalyse (Demonstrator)</h3>
+              <p data-en="Conceptual example: analysing a technical procurement process from requirement to award, with Claude as an analysis partner and agents for preparation. Clearly marked as a concept, not a client project.">
+                Konzeptionelles Beispiel: Analyse eines technischen Beschaffungsprozesses vom Bedarf bis zur Vergabe,
+                mit Claude als Analysepartner und Agenten für die Vorbereitung. Klar als Konzept gekennzeichnet, kein Kundenprojekt.
+              </p>
+              <div class="project-tags">
+                <span>Claude</span>
+                <span data-en="Process analysis">Prozessanalyse</span>
+                <span data-en="Automation">Automatisierung</span>
+              </div>
+              <div class="project-links">
+                <a class="btn-outline" href="/dpt-demo.html" data-en="More details">Mehr Details</a>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -241,11 +270,18 @@
           <div class="section-body">
             <div class="timeline">
               <article class="timeline-item">
-                <small>2025</small>
+                <small>10/2025–12/2025</small>
                 <h3>Technical Solution Consultant</h3>
                 <p data-i18n="bg1_text">
                   Implementierungsunterstützung für Ivalua eProcurement-Lösungen: Anforderungsanalyse,
                   Systemkonfiguration, Begleitung von Kundenteams.
+                </p>
+              </article>
+              <article class="timeline-item">
+                <small>01/2025–09/2025</small>
+                <h3 data-i18n="bg3_title">Strategischer Projekteinkäufer / Lead Buyer</h3>
+                <p data-i18n="bg3_text">
+                    Verantwortung für Einkaufsprojekte, Lieferantenverhandlungen und cross-funktionale Zusammenarbeit.
                 </p>
               </article>
               <article class="timeline-item">
@@ -256,19 +292,13 @@
                 </p>
               </article>
               <article class="timeline-item">
-                <small>2021–2024</small>
-                <h3 data-i18n="bg3_title">Strategischer Projekteinkäufer / Lead Buyer</h3>
-                <p data-i18n="bg3_text">
-                    Verantwortung für Einkaufsprojekte, Lieferantenverhandlungen und cross-funktionale Zusammenarbeit.
-                </p>
-              </article>
-              <article class="timeline-item">
-              <small>2019–2021</small>
+              <small>2019–2024</small>
               <h3 data-i18n="bg4_title">Strategischer Projekteinkäufer</h3>
               <p data-i18n="bg4_text">
                 Fokus auf projektorientierte Beschaffung, Lieferantenmanagement und strukturierte Prozesse.
               </p>
             </article> 
+            </div>
           </div>
         </div>
       </section>
@@ -304,5 +334,20 @@
 
   
   <script src="assets/js/main.js" defer></script>
+  <script>
+    (function () {
+      var btn = document.getElementById("langToggle");
+      var nodes = document.querySelectorAll("[data-en]");
+      nodes.forEach(function (el) { el.setAttribute("data-de", el.innerHTML); });
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var en = btn.textContent.trim() === "DE";
+          nodes.forEach(function (el) {
+            el.innerHTML = en ? el.getAttribute("data-en") : el.getAttribute("data-de");
+          });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
